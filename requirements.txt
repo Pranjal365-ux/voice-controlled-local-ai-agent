@@ -1,0 +1,30 @@
+# ──────────────────────────────────────────────────────────────
+# Voice-Controlled Local AI Agent — Requirements
+# Python 3.10+ required
+# ──────────────────────────────────────────────────────────────
+
+# UI
+streamlit>=1.35.0
+
+# Speech-to-Text (local, CPU-friendly)
+faster-whisper>=1.0.0
+
+# HTTP client for Ollama API
+requests>=2.31.0
+
+# Standard library only used beyond this point
+# (os, re, json, logging, subprocess, tempfile, dataclasses, pathlib)
+
+# ──────────────────────────────────────────────────────────────
+# SYSTEM DEPENDENCIES (install separately — NOT via pip)
+# ──────────────────────────────────────────────────────────────
+# 1. FFmpeg  — for audio decoding
+#    macOS:   brew install ffmpeg
+#    Ubuntu:  sudo apt install ffmpeg
+#    Windows: https://ffmpeg.org/download.html (add to PATH)
+#
+# 2. Ollama  — for local LLM inference
+#    Install: https://ollama.com/download
+#    Then run: ollama pull mistral
+#              ollama serve
+# ──────────────────────────────────────────────────────────────

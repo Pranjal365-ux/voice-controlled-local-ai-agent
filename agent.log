@@ -1,0 +1,175 @@
+2026-04-15 18:58:55,037 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpjpbrhd8w.m4a
+2026-04-15 18:58:58,161 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 18:59:11,256 | INFO     | agent.stt | Non-WAV format detected (.m4a). Converting via FFmpeg...
+2026-04-15 18:59:11,260 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpjpbrhd8w.m4a -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmpyq6mwa0s.wav
+2026-04-15 18:59:14,407 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmpyq6mwa0s.wav
+2026-04-15 18:59:14,407 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 18:59:18,220 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 18:59:21,030 | INFO     | agent.stt | Starting transcription...
+2026-04-15 18:59:21,440 | INFO     | faster_whisper | Processing audio with duration 00:04.992
+2026-04-15 18:59:22,175 | INFO     | faster_whisper | VAD filter removed 00:02.576 of audio
+2026-04-15 18:59:25,463 | INFO     | faster_whisper | Detected language 'en' with probability 0.68
+2026-04-15 18:59:28,457 | INFO     | agent.stt | Transcription: 'Test file'
+2026-04-15 18:59:28,518 | INFO     | agent.pipeline | [Pipeline] Transcription: 'Test file'
+2026-04-15 18:59:28,519 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 18:59:28,519 | INFO     | agent.intent | Detecting intent for: 'Test file'
+2026-04-15 19:15:09,739 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmp56hekpgz.wav
+2026-04-15 19:15:10,183 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 19:15:10,189 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmp56hekpgz.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmpx4zfst0k.wav
+2026-04-15 19:15:10,590 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmpx4zfst0k.wav
+2026-04-15 19:15:10,590 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 19:15:11,273 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 19:15:14,263 | INFO     | agent.stt | Starting transcription...
+2026-04-15 19:15:14,776 | INFO     | faster_whisper | Processing audio with duration 00:07.680
+2026-04-15 19:15:15,041 | INFO     | faster_whisper | VAD filter removed 00:05.296 of audio
+2026-04-15 19:15:18,195 | INFO     | faster_whisper | Detected language 'en' with probability 0.69
+2026-04-15 19:15:21,370 | INFO     | agent.stt | Transcription: 'Explain photosynthesis.'
+2026-04-15 19:15:21,438 | INFO     | agent.pipeline | [Pipeline] Transcription: 'Explain photosynthesis.'
+2026-04-15 19:15:21,439 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 19:15:21,440 | INFO     | agent.intent | Detecting intent for: 'Explain photosynthesis.'
+2026-04-15 19:19:15,079 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpihhkrppa.wav
+2026-04-15 19:19:15,935 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 19:19:15,943 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpihhkrppa.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmpau9x30l2.wav
+2026-04-15 19:19:16,891 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmpau9x30l2.wav
+2026-04-15 19:19:16,892 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 19:19:20,350 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 19:19:24,189 | INFO     | agent.stt | Starting transcription...
+2026-04-15 19:19:25,053 | INFO     | faster_whisper | Processing audio with duration 00:03.060
+2026-04-15 19:19:25,158 | INFO     | faster_whisper | VAD filter removed 00:00.528 of audio
+2026-04-15 19:19:27,553 | INFO     | faster_whisper | Detected language 'en' with probability 0.55
+2026-04-15 19:19:29,862 | INFO     | agent.stt | Transcription: 'Explain photos and thesis.'
+2026-04-15 19:19:29,925 | INFO     | agent.pipeline | [Pipeline] Transcription: 'Explain photos and thesis.'
+2026-04-15 19:19:29,926 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 19:19:29,927 | INFO     | agent.intent | Detecting intent for: 'Explain photos and thesis.'
+2026-04-15 19:21:35,116 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpb_mw22n2.wav
+2026-04-15 19:21:41,486 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 19:21:41,494 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpb_mw22n2.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmp35kd1hq2.wav
+2026-04-15 19:21:42,197 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmp35kd1hq2.wav
+2026-04-15 19:21:42,198 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 19:21:43,373 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 19:21:46,207 | INFO     | agent.stt | Starting transcription...
+2026-04-15 19:21:47,096 | INFO     | faster_whisper | Processing audio with duration 00:05.040
+2026-04-15 19:21:47,236 | INFO     | faster_whisper | VAD filter removed 00:00.848 of audio
+2026-04-15 19:21:50,511 | INFO     | faster_whisper | Detected language 'en' with probability 0.69
+2026-04-15 19:21:58,081 | INFO     | agent.stt | Transcription: 'Explain Photosynthesis'
+2026-04-15 19:21:58,285 | INFO     | agent.pipeline | [Pipeline] Transcription: 'Explain Photosynthesis'
+2026-04-15 19:21:58,286 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 19:21:58,286 | INFO     | agent.intent | Detecting intent for: 'Explain Photosynthesis'
+2026-04-15 19:58:17,901 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpzlp0x8bj.wav
+2026-04-15 19:58:21,161 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 19:58:21,164 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpzlp0x8bj.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmp93ftr5tc.wav
+2026-04-15 19:58:23,598 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmp93ftr5tc.wav
+2026-04-15 19:58:23,598 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 19:58:24,805 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 19:58:28,000 | INFO     | agent.stt | Starting transcription...
+2026-04-15 19:58:28,895 | INFO     | faster_whisper | Processing audio with duration 00:06.300
+2026-04-15 19:58:29,092 | INFO     | faster_whisper | VAD filter removed 00:02.672 of audio
+2026-04-15 19:58:31,912 | INFO     | faster_whisper | Detected language 'en' with probability 0.60
+2026-04-15 19:58:34,933 | INFO     | agent.stt | Transcription: 'Explain photosynthesis.'
+2026-04-15 19:58:35,006 | INFO     | agent.pipeline | [Pipeline] Transcription: 'Explain photosynthesis.'
+2026-04-15 19:58:35,007 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 19:58:35,008 | INFO     | agent.intent | Detecting intent for: 'Explain photosynthesis.'
+2026-04-15 20:01:03,740 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpahftut03.wav
+2026-04-15 20:01:04,839 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 20:01:04,844 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpahftut03.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmp1tswmb4m.wav
+2026-04-15 20:01:05,600 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmp1tswmb4m.wav
+2026-04-15 20:01:05,601 | INFO     | agent.stt | Loading faster-whisper model: tiny
+2026-04-15 20:01:06,252 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/revision/main "HTTP/1.1 200 OK"
+2026-04-15 20:01:06,671 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-15 20:01:06,674 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-04-15 20:01:06,678 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/model.bin "HTTP/1.1 302 Found"
+2026-04-15 20:01:06,680 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-tiny/resolve/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-04-15 20:01:06,695 | WARNING  | huggingface_hub.utils._http | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-04-15 20:01:06,715 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-04-15 20:01:06,759 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-15 20:01:06,765 | INFO     | httpx | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-15 20:01:06,860 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/config.json "HTTP/1.1 200 OK"
+2026-04-15 20:01:06,863 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/vocabulary.txt "HTTP/1.1 200 OK"
+2026-04-15 20:01:06,866 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-tiny/d90ca5fe260221311c53c58e660288d3deb8d356/tokenizer.json "HTTP/1.1 200 OK"
+2026-04-15 20:01:10,346 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-tiny/xet-read-token/d90ca5fe260221311c53c58e660288d3deb8d356 "HTTP/1.1 200 OK"
+2026-04-15 20:01:18,874 | INFO     | agent.pipeline | [Pipeline] Intent: chat (confidence: 0.98)
+2026-04-15 20:01:18,874 | INFO     | agent.pipeline | [Pipeline] Stage 3: Executing tool for intent 'chat'
+2026-04-15 20:01:18,875 | INFO     | agent.tools | [Tool] chat | task: Explain the process of photosynthesis
+2026-04-15 20:01:45,823 | INFO     | agent.stt | Starting transcription...
+2026-04-15 20:01:48,043 | INFO     | faster_whisper | Processing audio with duration 00:06.960
+2026-04-15 20:01:48,201 | INFO     | faster_whisper | VAD filter removed 00:00.432 of audio
+2026-04-15 20:01:50,203 | INFO     | faster_whisper | Detected language 'en' with probability 0.91
+2026-04-15 20:01:52,420 | INFO     | agent.stt | Transcription: 'write a code in Python to add two numbers, input it for usage.'
+2026-04-15 20:01:52,498 | INFO     | agent.pipeline | [Pipeline] Transcription: 'write a code in Python to add two numbers, input it for usage.'
+2026-04-15 20:01:52,500 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 20:01:52,502 | INFO     | agent.intent | Detecting intent for: 'write a code in Python to add two numbers, input it for usage.'
+2026-04-15 20:02:06,308 | INFO     | agent.pipeline | [Pipeline] Tool execution successful: Generated conversational response
+2026-04-15 20:02:06,309 | INFO     | agent.pipeline | [Pipeline] Complete in 228.41s | success=True
+2026-04-15 20:04:12,876 | INFO     | agent.pipeline | [Pipeline] Intent: write_code (confidence: 0.98)
+2026-04-15 20:04:12,902 | INFO     | agent.pipeline | [Pipeline] Stage 3: Executing tool for intent 'write_code'
+2026-04-15 20:04:12,907 | INFO     | agent.tools | [Tool] write_code | task: Python addition function
+2026-04-15 20:07:43,040 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpmek6z5jx.wav
+2026-04-15 20:07:43,922 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 20:07:43,949 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpmek6z5jx.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmpuk__i7j3.wav
+2026-04-15 20:07:44,754 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmpuk__i7j3.wav
+2026-04-15 20:07:44,755 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 20:07:48,410 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 20:07:54,819 | INFO     | agent.stt | Starting transcription...
+2026-04-15 20:07:59,090 | INFO     | faster_whisper | Processing audio with duration 00:06.660
+2026-04-15 20:07:59,489 | INFO     | faster_whisper | VAD filter removed 00:02.576 of audio
+2026-04-15 20:08:03,585 | INFO     | faster_whisper | Detected language 'en' with probability 0.43
+2026-04-15 20:08:07,042 | INFO     | agent.tools | Code file created: C:\Users\Pranjal\mem0 AI\output\python_addition_function_20260415_200807.py
+2026-04-15 20:08:07,044 | INFO     | agent.pipeline | [Pipeline] Tool execution successful: Generated Python and saved to 'output/python_addition_function_20260415_200807.py'
+2026-04-15 20:08:07,044 | INFO     | agent.pipeline | [Pipeline] Complete in 423.30s | success=True
+2026-04-15 20:08:07,672 | INFO     | agent.stt | Transcription: 'I write a Python code to input two numbers and add them.'
+2026-04-15 20:08:07,801 | INFO     | agent.pipeline | [Pipeline] Transcription: 'I write a Python code to input two numbers and add them.'
+2026-04-15 20:08:07,801 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 20:08:07,802 | INFO     | agent.intent | Detecting intent for: 'I write a Python code to input two numbers and add them.'
+2026-04-15 20:09:41,368 | INFO     | agent.pipeline | [Pipeline] Intent: write_code (confidence: 0.98)
+2026-04-15 20:09:41,507 | INFO     | agent.pipeline | [Pipeline] Stage 3: Executing tool for intent 'write_code'
+2026-04-15 20:09:41,524 | INFO     | agent.tools | [Tool] write_code | task: Python script for adding two user-inputted numbers
+2026-04-15 20:10:56,394 | INFO     | agent.tools | Code file created: C:\Users\Pranjal\mem0 AI\output\python_script_for_adding_two_u_20260415_201056.py
+2026-04-15 20:10:56,443 | INFO     | agent.pipeline | [Pipeline] Tool execution successful: Generated Python and saved to 'output/python_script_for_adding_two_u_20260415_201056.py'
+2026-04-15 20:10:56,456 | INFO     | agent.pipeline | [Pipeline] Complete in 193.42s | success=True
+2026-04-15 20:12:09,166 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmp9pcz7b7a.wav
+2026-04-15 20:12:09,569 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 20:12:09,576 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmp9pcz7b7a.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmpmxqfac5e.wav
+2026-04-15 20:12:10,058 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmpmxqfac5e.wav
+2026-04-15 20:12:10,063 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 20:12:11,175 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 20:12:15,180 | INFO     | agent.stt | Starting transcription...
+2026-04-15 20:12:15,664 | INFO     | faster_whisper | Processing audio with duration 00:04.020
+2026-04-15 20:12:15,808 | INFO     | faster_whisper | VAD filter removed 00:01.680 of audio
+2026-04-15 20:12:21,628 | INFO     | faster_whisper | Detected language 'en' with probability 0.79
+2026-04-15 20:12:32,782 | INFO     | agent.stt | Transcription: 'I explained what it meant to me.'
+2026-04-15 20:12:33,016 | INFO     | agent.pipeline | [Pipeline] Transcription: 'I explained what it meant to me.'
+2026-04-15 20:12:33,017 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 20:12:33,017 | INFO     | agent.intent | Detecting intent for: 'I explained what it meant to me.'
+2026-04-15 20:12:46,122 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmpzatjt8sg.wav
+2026-04-15 20:12:47,223 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 20:12:47,287 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmpzatjt8sg.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmpwyccegfo.wav
+2026-04-15 20:12:55,558 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmpwyccegfo.wav
+2026-04-15 20:12:55,558 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 20:12:56,411 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 20:13:00,618 | INFO     | agent.stt | Starting transcription...
+2026-04-15 20:13:01,025 | INFO     | faster_whisper | Processing audio with duration 00:04.020
+2026-04-15 20:13:01,158 | INFO     | faster_whisper | VAD filter removed 00:01.680 of audio
+2026-04-15 20:13:04,821 | INFO     | faster_whisper | Detected language 'en' with probability 0.79
+2026-04-15 20:13:10,240 | INFO     | agent.stt | Transcription: 'I explained what it meant to me.'
+2026-04-15 20:13:10,399 | INFO     | agent.pipeline | [Pipeline] Transcription: 'I explained what it meant to me.'
+2026-04-15 20:13:10,401 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 20:13:10,403 | INFO     | agent.intent | Detecting intent for: 'I explained what it meant to me.'
+2026-04-15 20:15:33,603 | INFO     | agent.pipeline | [Pipeline] Intent: chat (confidence: 0.98)
+2026-04-15 20:15:33,738 | INFO     | agent.pipeline | [Pipeline] Stage 3: Executing tool for intent 'chat'
+2026-04-15 20:15:33,755 | INFO     | agent.tools | [Tool] chat | task: Explained personal understanding of a concept
+2026-04-15 20:17:20,155 | INFO     | agent.pipeline | [Pipeline] Tool execution successful: Generated conversational response
+2026-04-15 20:17:20,168 | INFO     | agent.pipeline | [Pipeline] Complete in 311.00s | success=True
+2026-04-15 20:20:16,044 | INFO     | agent.pipeline | [Pipeline] Starting | audio: C:\Users\Pranjal\AppData\Local\Temp\tmp1w_pr7vr.wav
+2026-04-15 20:20:16,760 | INFO     | agent.pipeline | [Pipeline] Stage 1: Transcription
+2026-04-15 20:20:16,774 | INFO     | agent.stt | Running FFmpeg: ffmpeg -y -i C:\Users\Pranjal\AppData\Local\Temp\tmp1w_pr7vr.wav -ar 16000 -ac 1 -f wav C:\Users\Pranjal\AppData\Local\Temp\tmplxabikia.wav
+2026-04-15 20:20:17,061 | INFO     | agent.stt | FFmpeg conversion successful -> C:\Users\Pranjal\AppData\Local\Temp\tmplxabikia.wav
+2026-04-15 20:20:17,062 | INFO     | agent.stt | Loading faster-whisper model: base
+2026-04-15 20:20:17,761 | INFO     | httpx | HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-04-15 20:20:19,491 | INFO     | agent.stt | Starting transcription...
+2026-04-15 20:20:19,741 | INFO     | faster_whisper | Processing audio with duration 00:03.960
+2026-04-15 20:20:19,821 | INFO     | faster_whisper | VAD filter removed 00:01.424 of audio
+2026-04-15 20:20:21,769 | INFO     | faster_whisper | Detected language 'en' with probability 0.65
+2026-04-15 20:20:24,169 | INFO     | agent.stt | Transcription: 'The plane photos and says to me.'
+2026-04-15 20:20:24,223 | INFO     | agent.pipeline | [Pipeline] Transcription: 'The plane photos and says to me.'
+2026-04-15 20:20:24,223 | INFO     | agent.pipeline | [Pipeline] Stage 2: Intent Detection
+2026-04-15 20:20:24,223 | INFO     | agent.intent | Detecting intent for: 'The plane photos and says to me.'
